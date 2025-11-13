@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בדיקה פשוטה - YouTube</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        h1 { color: #333; }
+        
+        .video {
+            margin: 30px 0;
+            border: 2px solid #ddd;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        
+        iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+        
+        .info {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>בדיקה פשוטה של YouTube Embed</h1>
+    
+    <div class="info">
+        <strong>הסרטון:</strong> kCc8FmEb1nY (אותו סרטון שבדקת)<br>
+        <strong>שיטת Embed:</strong> הכי בסיסית שיש - בדיוק כמו שYouTube ממליץ
+    </div>
+    
+    <div class="video">
+        <h3>גרסה 1: Embed רגיל לגמרי (ללא פרמטרים)</h3>
+        <iframe src="https://www.youtube.com/embed/kCc8FmEb1nY" 
+                allowfullscreen>
+        </iframe>
+    </div>
+    
+    <div class="video">
+        <h3>גרסה 2: עם autoplay (אולי יכריח פרסומות)</h3>
+        <iframe src="https://www.youtube.com/embed/kCc8FmEb1nY?autoplay=1&mute=1" 
+                allow="autoplay"
+                allowfullscreen>
+        </iframe>
+    </div>
+    
+    <div class="video">
+        <h3>גרסה 3: Embed של YouTube המלא (מה ש-YouTube עצמו נותן)</h3>
+        <iframe src="https://www.youtube.com/embed/kCc8FmEb1nY" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+        </iframe>
+    </div>
+    
+    <div class="info">
+        <h3>השוואה:</h3>
+        <p>פתח את הסרטון הזה ישירות ב-YouTube:</p>
+        <a href="https://www.youtube.com/watch?v=kCc8FmEb1nY" target="_blank" style="font-size: 18px;">
+            לחץ כאן לפתיחה ב-YouTube
+        </a>
+        <p style="margin-top: 20px;">
+            <strong>שאלה:</strong> האם יש פרסומות באחת מ-3 הגרסאות למעלה?<br>
+            אם לא - יש משהו שחוסם את הפרסומות ברמת הדפדפן/מערכת
+        </p>
+    </div>
+</body>
+</html>
